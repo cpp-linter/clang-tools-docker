@@ -78,6 +78,7 @@ jobs:
           body-path: ${{ runner.temp }}/body.md
           labels: |
             automated
+            maintenance
           assignees: |
             ${{ github.actor }}
 
