@@ -6,7 +6,7 @@
 ARG BASE_IMAGE
 
 # ---- fetch: download and verify the binaries for the target platform ----
-FROM --platform=$BUILDPLATFORM alpine:3.24 AS fetch
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS fetch
 # RELEASES is a list of <major>=<version>=<release tag>, separated by spaces.
 ARG RELEASES
 ARG TARGETARCH
